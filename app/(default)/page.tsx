@@ -3,7 +3,6 @@ export const metadata = {
   description: "world see see",
 };
 
-import HomeMap from "@/components/map/home";
 
 export default function Home() {
   return (
@@ -12,7 +11,7 @@ export default function Home() {
         <h1 className="text-4xl font-bold text-white mb-4">
           Welcome to World
         </h1>
-        <HomeMap />
+        <a href="https://www.nmmc.cc/eDetail?id=1">参考国家海洋馆</a>
         <p className="text-lg text-white mb-8">traval china, travel world</p>
       </div>
     </>
